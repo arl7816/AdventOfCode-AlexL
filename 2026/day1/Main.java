@@ -3,8 +3,10 @@ javac .\Main.java
 java Main
 */
 
+import IOHelper.IOHelper; 
+
 public class Main{
     public static void main(String[] args){
-        System.out.println("Hello Day 1");
+        IOHelper.simpleTest("Simple test for my package setup");
     }
 }
